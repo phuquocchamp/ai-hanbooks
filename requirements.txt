@@ -1,0 +1,14 @@
+# Notebook Config
+jupyterlab
+jupyterthemes
+catppuccin-jupyterlab
+
+# Packages
+pandas
+numpy
+matplotlib
+scikit-learn
+xgboost
+scipy
+tensorflow
+opencv-python

@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyd
+*.so
+
+# Virtual environment
+venv/
+.venv/
+env/
+.env/
+
+# Editor/IDE files
+.idea/
+.vscode/
+*.swp
+*.bak
+
+# Logs and temporary files
+*.log
+*.tmp
+temp/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Configuration files (if not meant for version control)
+config.ini
+.env
+
+# Jupyter Notebook specific files
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
